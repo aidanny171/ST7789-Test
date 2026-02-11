@@ -1,0 +1,12 @@
+#include <Adafruit_GFX.h>    // Core graphics library
+#include <Adafruit_ST7789.h> // Hardware-specific library for ST7789
+#include <SPI.h>
+
+#define TFT_MOSI 23
+#define TFT_SCLK 18
+#define TFT_CS   5
+#define TFT_DC   16
+#define TFT_RST  17
+#define TFT_BL   4
+
+Adafruit_ST7789 tft(TFT_CS, TFT_DC, TFT_RST);
